@@ -62,7 +62,7 @@ prf-insights/
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/beaverbit/prf-insights.git
+git clone https://github.com/ojhonatanls/prf-insights.git
 cd prf-insights
 ```
 
